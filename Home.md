@@ -4,4 +4,4 @@ https://docs.google.com/document/d/1TcyR-VOwb6gS5ACFdcTpmaXJbfJogO5uZ8YWttjbfcY/
 
 # Concept art
 
-[http://imgur.com/tFRwGsS - concept art url](http://imgur.com/tFRwGsS)
+![](http://i.imgur.com/tFRwGsS.png)
