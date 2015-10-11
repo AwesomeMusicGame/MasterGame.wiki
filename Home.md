@@ -4,7 +4,7 @@ https://docs.google.com/document/d/1TcyR-VOwb6gS5ACFdcTpmaXJbfJogO5uZ8YWttjbfcY/
 
 # Features hry a časový plán
 
-https://docs.google.com/document/d/1JF7TeIfXiLfI52rqvXA8WkRDdOMJcehmRjJyeRUacrg/edit
+https://docs.google.com/document/d/1JF7TeIfXiLfI52rqvXA8WkRDdOMJcehmRjJyeRUacrg/edit?usp=sharing
 
 # Concept art
 
