@@ -9,3 +9,6 @@ https://docs.google.com/document/d/1JF7TeIfXiLfI52rqvXA8WkRDdOMJcehmRjJyeRUacrg/
 # Concept art
 
 ![](http://i.imgur.com/tFRwGsS.png)
+
+
+![nota](http://imgur.com/k6Q3jxF)
