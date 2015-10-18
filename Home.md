@@ -11,4 +11,4 @@ https://docs.google.com/document/d/1JF7TeIfXiLfI52rqvXA8WkRDdOMJcehmRjJyeRUacrg/
 ![](http://i.imgur.com/tFRwGsS.png)
 
 
-![nota](http://imgur.com/k6Q3jxF)
+![nota](http://i.imgur.com/k6Q3jxF.png)
