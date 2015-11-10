@@ -2,9 +2,9 @@
 
 https://docs.google.com/document/d/1TcyR-VOwb6gS5ACFdcTpmaXJbfJogO5uZ8YWttjbfcY/edit?usp=sharing
 
-# Features hry a časový plán
+# TODO
 
-https://docs.google.com/document/d/1JF7TeIfXiLfI52rqvXA8WkRDdOMJcehmRjJyeRUacrg/edit?usp=sharing
+https://docs.google.com/document/d/13RRPWkMC9TP0kFhG5C6Ujzhu-dA9FpG4tOBBkW2xSQ0/edit?usp=sharing 
 
 # Concept art
 
